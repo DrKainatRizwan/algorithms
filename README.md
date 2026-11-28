@@ -9,6 +9,7 @@ A collection of from-scratch implementations of algorithms in optimisation, adve
 <!-- PROJECTS:START -->
 | Date | Project | Description |
 |------|---------|-------------|
+| 2026-11-28 | [Paxos and Multi-Paxos Consensus Simulator with Message Loss, Failover and Safety Checking](paxos-multi-paxos-consensus-simulator/) | Single-decree Paxos and a Multi-Paxos replicated log on a lossy, partitionable network, with an independent safety checker that catches a deliberately broken proposer. |
 | 2026-11-28 | [Kademlia DHT Simulator: XOR Routing, Iterative Lookup and Churn](kademlia-dht-xor-routing/) | Kademlia peer-to-peer simulator with XOR k-buckets, iterative parallel lookups, replication and churn experiments showing logarithmic lookup cost. |
 | 2026-11-27 | [Private Set Intersection and Private Information Retrieval: Diffie-Hellman PSI, XOR/Cube PIR and Paillier PIR](private-set-intersection-pir-protocols/) | Diffie-Hellman and Bloom-filter PSI with a dictionary attack on naive hashing, plus XOR, cube and Paillier PIR with exact privacy audits and communication benchmarks. |
 | 2026-11-27 | [Counterfactual Regret Minimisation for Kuhn and Leduc Poker: CFR, CFR+, DCFR and Monte-Carlo Sampling](cfr-kuhn-leduc-poker-equilibrium/) | Vectorised CFR, CFR+, linear and discounted CFR plus external/outcome-sampling MCCFR on Kuhn and Leduc poker, validated by exact best responses and the analytic Kuhn equilibrium family. |
