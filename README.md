@@ -9,6 +9,7 @@ A collection of from-scratch implementations of algorithms in optimisation, adve
 <!-- PROJECTS:START -->
 | Date | Project | Description |
 |------|---------|-------------|
+| 2026-11-29 | [DP-SGD with Per-Sample Clipping and Renyi Privacy Accounting on Logistic and MLP Classifiers](dp-sgd-renyi-accounting-clipping/) | DP-SGD from scratch with per-sample clipping, adaptive clip norms, a Renyi-DP accountant for the subsampled Gaussian and a membership-inference audit. |
 | 2026-11-29 | [Multi-Objective Optimisation: NSGA-II, MOEA/D and Hypervolume Indicators on ZDT and DTLZ Benchmarks](multi-objective-nsga2-moead-hypervolume/) | NSGA-II and MOEA/D from scratch with exact and Monte-Carlo hypervolume, IGD and spacing indicators, benchmarked on ZDT1-3 and DTLZ2. |
 | 2026-11-28 | [Paxos and Multi-Paxos Consensus Simulator with Message Loss, Failover and Safety Checking](paxos-multi-paxos-consensus-simulator/) | Single-decree Paxos and a Multi-Paxos replicated log on a lossy, partitionable network, with an independent safety checker that catches a deliberately broken proposer. |
 | 2026-11-28 | [Kademlia DHT Simulator: XOR Routing, Iterative Lookup and Churn](kademlia-dht-xor-routing/) | Kademlia peer-to-peer simulator with XOR k-buckets, iterative parallel lookups, replication and churn experiments showing logarithmic lookup cost. |
