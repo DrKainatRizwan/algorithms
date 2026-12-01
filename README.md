@@ -9,6 +9,7 @@ A collection of from-scratch implementations of algorithms in optimisation, adve
 <!-- PROJECTS:START -->
 | Date | Project | Description |
 |------|---------|-------------|
+| 2026-12-01 | [Eligibility Traces: TD(lambda), True Online TD(lambda), SARSA(lambda) and Watkins's Q(lambda) with Tile Coding](td-lambda-eligibility-traces-sarsa/) | Forward and backward view TD(lambda), true online TD(lambda) checked against the online lambda-return oracle, and SARSA(lambda)/Q(lambda) control on cliff walking and tile-coded mountain car. |
 | 2026-11-30 | [Reverse-Mode Automatic Differentiation Engine with Gradient Checking, Hessian Products and Neural Network Training](reverse-mode-autodiff-gradient-checking/) | Reverse-mode autodiff in numpy with a dual-number forward-mode oracle, finite-difference gradient checking, Hessian-vector products and MLP training. |
 | 2026-11-29 | [DP-SGD with Per-Sample Clipping and Renyi Privacy Accounting on Logistic and MLP Classifiers](dp-sgd-renyi-accounting-clipping/) | DP-SGD from scratch with per-sample clipping, adaptive clip norms, a Renyi-DP accountant for the subsampled Gaussian and a membership-inference audit. |
 | 2026-11-29 | [Multi-Objective Optimisation: NSGA-II, MOEA/D and Hypervolume Indicators on ZDT and DTLZ Benchmarks](multi-objective-nsga2-moead-hypervolume/) | NSGA-II and MOEA/D from scratch with exact and Monte-Carlo hypervolume, IGD and spacing indicators, benchmarked on ZDT1-3 and DTLZ2. |
