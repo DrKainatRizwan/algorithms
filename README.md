@@ -9,6 +9,7 @@ A collection of from-scratch implementations of algorithms in optimisation, adve
 <!-- PROJECTS:START -->
 | Date | Project | Description |
 |------|---------|-------------|
+| 2026-12-01 | [Streaming Quantile Sketches: Greenwald-Khanna, KLL, t-digest and Reservoir Sampling](streaming-quantile-sketches-gk-kll/) | Greenwald-Khanna, KLL and t-digest quantile sketches plus reservoir samplers (R, L, weighted), benchmarked on rank error and tail accuracy across stream shapes. |
 | 2026-12-01 | [Eligibility Traces: TD(lambda), True Online TD(lambda), SARSA(lambda) and Watkins's Q(lambda) with Tile Coding](td-lambda-eligibility-traces-sarsa/) | Forward and backward view TD(lambda), true online TD(lambda) checked against the online lambda-return oracle, and SARSA(lambda)/Q(lambda) control on cliff walking and tile-coded mountain car. |
 | 2026-11-30 | [Reverse-Mode Automatic Differentiation Engine with Gradient Checking, Hessian Products and Neural Network Training](reverse-mode-autodiff-gradient-checking/) | Reverse-mode autodiff in numpy with a dual-number forward-mode oracle, finite-difference gradient checking, Hessian-vector products and MLP training. |
 | 2026-11-29 | [DP-SGD with Per-Sample Clipping and Renyi Privacy Accounting on Logistic and MLP Classifiers](dp-sgd-renyi-accounting-clipping/) | DP-SGD from scratch with per-sample clipping, adaptive clip norms, a Renyi-DP accountant for the subsampled Gaussian and a membership-inference audit. |
