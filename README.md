@@ -9,6 +9,7 @@ A collection of from-scratch implementations of algorithms in optimisation, adve
 <!-- PROJECTS:START -->
 | Date | Project | Description |
 |------|---------|-------------|
+| 2026-12-03 | [Gradient Boosting, AdaBoost and Robustness Analysis for Tree Ensembles](gradient-boosting-adaboost-robust-trees/) | Newton gradient boosting and SAMME AdaBoost on a shared exact-greedy tree, with an L-infinity evasion attack, a sound per-tree certificate and adversarial training. |
 | 2026-12-03 | [Min-Cost Flow Toolkit: Successive Shortest Paths, Cycle Canceling and Network Simplex](min-cost-flow-network-simplex-cycle-canceling/) | Successive shortest paths, cycle canceling (Bellman-Ford and minimum-mean) and primal network simplex with an optimality certificate, checked against brute force on assignment and transportation problems. |
 | 2026-12-02 | [Optimal Control: LQR, iLQR Trajectory Optimisation and MPC with Riccati Solvers](lqr-ilqr-trajectory-optimization/) | Finite and infinite-horizon LQR with fixed-point and doubling Riccati solvers, control-limited iLQR with line search and obstacles, and warm-started MPC compared under process noise. |
 | 2026-12-01 | [Streaming Quantile Sketches: Greenwald-Khanna, KLL, t-digest and Reservoir Sampling](streaming-quantile-sketches-gk-kll/) | Greenwald-Khanna, KLL and t-digest quantile sketches plus reservoir samplers (R, L, weighted), benchmarked on rank error and tail accuracy across stream shapes. |
