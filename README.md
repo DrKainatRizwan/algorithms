@@ -9,6 +9,7 @@ A collection of from-scratch implementations of algorithms in optimisation, adve
 <!-- PROJECTS:START -->
 | Date | Project | Description |
 |------|---------|-------------|
+| 2026-12-05 | [Gaussian Mixture Models: EM, Covariance Structures and Model Selection](gaussian-mixture-em-model-selection/) | Gaussian mixtures fitted by EM with full, diagonal, spherical and tied covariances, k-means++ initialisation, BIC/AIC/ICL model selection and likelihood-based anomaly scoring. |
 | 2026-12-04 | [Approximation Algorithms: Bin Packing, Scheduling, Knapsack and Covering with Empirical Ratio Verification](approx-bin-packing-scheduling-ratios/) | Bin packing, makespan scheduling, knapsack FPTAS, vertex cover and set cover heuristics checked against exact optima and tight worst-case families. |
 | 2026-12-04 | [Frank-Wolfe and Projection-Free Optimisation: Vanilla, Away-Step and Pairwise Variants](frank-wolfe-projection-free-optimization/) | Vanilla, away-step and pairwise Frank-Wolfe over simplex, l1, l2 and nuclear-norm domains with gap certificates, compared to projected gradient on regression and matrix completion. |
 | 2026-12-03 | [Gradient Boosting, AdaBoost and Robustness Analysis for Tree Ensembles](gradient-boosting-adaboost-robust-trees/) | Newton gradient boosting and SAMME AdaBoost on a shared exact-greedy tree, with an L-infinity evasion attack, a sound per-tree certificate and adversarial training. |
