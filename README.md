@@ -9,6 +9,7 @@ A collection of from-scratch implementations of algorithms in optimisation, adve
 <!-- PROJECTS:START -->
 | Date | Project | Description |
 |------|---------|-------------|
+| 2026-12-06 | [PBFT Byzantine Consensus Simulator with View Changes and Fault Injection](pbft-byzantine-consensus-view-change/) | Practical Byzantine Fault Tolerance with three-phase ordering, checkpoints, certified view changes and state transfer, tested against mute, equivocating, lying and crashing replicas. |
 | 2026-12-06 | [Belief Propagation and Junction-Tree Inference on Discrete Graphical Models](belief-propagation-junction-tree-inference/) | Variable elimination, sum/max-product belief propagation with Bethe free energy, and Shafer-Shenoy junction-tree calibration, benchmarked against Gibbs sampling on Ising grids. |
 | 2026-12-05 | [Verifiable Secret Sharing: Pedersen Commitments, Feldman/Pedersen VSS, DKG and RSA Accumulators](pedersen-feldman-vss-rsa-accumulator/) | Pedersen commitments, Feldman and Pedersen VSS, joint-Feldman DKG with cheater disqualification and an RSA accumulator with membership and non-membership witnesses. |
 | 2026-12-05 | [Gaussian Mixture Models: EM, Covariance Structures and Model Selection](gaussian-mixture-em-model-selection/) | Gaussian mixtures fitted by EM with full, diagonal, spherical and tied covariances, k-means++ initialisation, BIC/AIC/ICL model selection and likelihood-based anomaly scoring. |
