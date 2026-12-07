@@ -9,6 +9,7 @@ A collection of from-scratch implementations of algorithms in optimisation, adve
 <!-- PROJECTS:START -->
 | Date | Project | Description |
 |------|---------|-------------|
+| 2026-12-07 | [Matrix Product State Quantum Simulator with Truncation Control and Two-Site DMRG](matrix-product-state-quantum-simulator/) | Matrix product state circuit simulation with optimal SVD truncation, SWAP routing, exact sampling and entanglement entropies, plus two-site DMRG with Lanczos validated against exact diagonalisation and free-fermion energies. |
 | 2026-12-06 | [PBFT Byzantine Consensus Simulator with View Changes and Fault Injection](pbft-byzantine-consensus-view-change/) | Practical Byzantine Fault Tolerance with three-phase ordering, checkpoints, certified view changes and state transfer, tested against mute, equivocating, lying and crashing replicas. |
 | 2026-12-06 | [Belief Propagation and Junction-Tree Inference on Discrete Graphical Models](belief-propagation-junction-tree-inference/) | Variable elimination, sum/max-product belief propagation with Bethe free energy, and Shafer-Shenoy junction-tree calibration, benchmarked against Gibbs sampling on Ising grids. |
 | 2026-12-05 | [Verifiable Secret Sharing: Pedersen Commitments, Feldman/Pedersen VSS, DKG and RSA Accumulators](pedersen-feldman-vss-rsa-accumulator/) | Pedersen commitments, Feldman and Pedersen VSS, joint-Feldman DKG with cheater disqualification and an RSA accumulator with membership and non-membership witnesses. |
