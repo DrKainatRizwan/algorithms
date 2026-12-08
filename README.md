@@ -9,6 +9,7 @@ A collection of from-scratch implementations of algorithms in optimisation, adve
 <!-- PROJECTS:START -->
 | Date | Project | Description |
 |------|---------|-------------|
+| 2026-12-08 | [Hamiltonian Simulation: Trotter-Suzuki Product Formulas and qDRIFT with Commutator Error Bounds](trotter-suzuki-hamiltonian-simulation-qdrift/) | Lie-Trotter, Strang and Suzuki product formulas as Pauli-rotation schedules plus qDRIFT, with exact error scaling, commutator bounds and cost-to-accuracy benchmarks on Ising and Heisenberg chains. |
 | 2026-12-08 | [Polar Codes: Successive Cancellation and List Decoding with CRC-Aided Selection](polar-codes-successive-cancellation-list/) | Polar transform, BEC/Bhattacharyya/Gaussian-approximation construction, SC and vectorised SCL decoding (ML-verified) with CRC-aided selection and AWGN/BEC error-rate benchmarks. |
 | 2026-12-07 | [Matrix Product State Quantum Simulator with Truncation Control and Two-Site DMRG](matrix-product-state-quantum-simulator/) | Matrix product state circuit simulation with optimal SVD truncation, SWAP routing, exact sampling and entanglement entropies, plus two-site DMRG with Lanczos validated against exact diagonalisation and free-fermion energies. |
 | 2026-12-06 | [PBFT Byzantine Consensus Simulator with View Changes and Fault Injection](pbft-byzantine-consensus-view-change/) | Practical Byzantine Fault Tolerance with three-phase ordering, checkpoints, certified view changes and state transfer, tested against mute, equivocating, lying and crashing replicas. |
