@@ -9,6 +9,7 @@ A collection of from-scratch implementations of algorithms in optimisation, adve
 <!-- PROJECTS:START -->
 | Date | Project | Description |
 |------|---------|-------------|
+| 2026-12-09 | [Compressed Sensing: Greedy Pursuit, Iterative Thresholding and Basis Pursuit](compressed-sensing-greedy-pursuit-recovery/) | OMP, CoSaMP, Subspace Pursuit, IHT/NIHT and ADMM basis pursuit with coherence and RIP diagnostics and empirical recovery phase-transition benchmarks. |
 | 2026-12-08 | [Hamiltonian Simulation: Trotter-Suzuki Product Formulas and qDRIFT with Commutator Error Bounds](trotter-suzuki-hamiltonian-simulation-qdrift/) | Lie-Trotter, Strang and Suzuki product formulas as Pauli-rotation schedules plus qDRIFT, with exact error scaling, commutator bounds and cost-to-accuracy benchmarks on Ising and Heisenberg chains. |
 | 2026-12-08 | [Polar Codes: Successive Cancellation and List Decoding with CRC-Aided Selection](polar-codes-successive-cancellation-list/) | Polar transform, BEC/Bhattacharyya/Gaussian-approximation construction, SC and vectorised SCL decoding (ML-verified) with CRC-aided selection and AWGN/BEC error-rate benchmarks. |
 | 2026-12-07 | [Matrix Product State Quantum Simulator with Truncation Control and Two-Site DMRG](matrix-product-state-quantum-simulator/) | Matrix product state circuit simulation with optimal SVD truncation, SWAP routing, exact sampling and entanglement entropies, plus two-site DMRG with Lanczos validated against exact diagonalisation and free-fermion energies. |
