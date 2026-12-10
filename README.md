@@ -9,6 +9,7 @@ A collection of from-scratch implementations of algorithms in optimisation, adve
 <!-- PROJECTS:START -->
 | Date | Project | Description |
 |------|---------|-------------|
+| 2026-12-10 | [Gröbner Bases and Buchberger's Algorithm with Elimination, Ideal Membership and Polynomial System Solving](groebner-bases-buchberger-ideal-solving/) | Exact-rational Buchberger algorithm with product/chain criteria, reduced bases, elimination, ideal membership, system solving and Gröbner-based graph 3-colouring. |
 | 2026-12-09 | [Contextual Bandits: LinUCB, Linear Thompson Sampling and Off-Policy Evaluation (IPS, SNIPS, Doubly Robust)](contextual-bandits-linucb-off-policy/) | Disjoint LinUCB, linear Thompson sampling and epsilon-greedy learners with Sherman-Morrison updates, plus IPS, SNIPS, direct-method and doubly robust off-policy estimators with bootstrap intervals. |
 | 2026-12-09 | [Compressed Sensing: Greedy Pursuit, Iterative Thresholding and Basis Pursuit](compressed-sensing-greedy-pursuit-recovery/) | OMP, CoSaMP, Subspace Pursuit, IHT/NIHT and ADMM basis pursuit with coherence and RIP diagnostics and empirical recovery phase-transition benchmarks. |
 | 2026-12-08 | [Hamiltonian Simulation: Trotter-Suzuki Product Formulas and qDRIFT with Commutator Error Bounds](trotter-suzuki-hamiltonian-simulation-qdrift/) | Lie-Trotter, Strang and Suzuki product formulas as Pauli-rotation schedules plus qDRIFT, with exact error scaling, commutator bounds and cost-to-accuracy benchmarks on Ising and Heisenberg chains. |
