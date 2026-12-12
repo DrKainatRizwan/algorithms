@@ -9,6 +9,7 @@ A collection of from-scratch implementations of algorithms in optimisation, adve
 <!-- PROJECTS:START -->
 | Date | Project | Description |
 |------|---------|-------------|
+| 2026-12-12 | [Low-Rank Matrix Completion and Robust PCA: Singular Value Thresholding, ALS and Principal Component Pursuit](low-rank-matrix-completion-robust-pca/) | Singular value thresholding, ALS and Soft-Impute matrix completion plus Principal Component Pursuit robust PCA (ALM and APG) with incoherence diagnostics, ratings and video separation benchmarks. |
 | 2026-12-11 | [Boolean Function Cryptanalysis: Walsh Spectra, Bent Functions, Algebraic Immunity and S-box Analysis](boolean-function-walsh-sbox-analysis/) | Fast Walsh/Moebius transforms, nonlinearity, bent and resilient constructions, algebraic immunity with annihilators, and LAT/DDT analysis of inversion, Gold and AES S-boxes. |
 | 2026-12-11 | [Priority Queue Zoo: Binary, Pairing, Fibonacci and Radix Heaps with Dijkstra Benchmarks](priority-queue-fibonacci-pairing-radix/) | Binary/d-ary, pairing, Fibonacci and radix heaps behind one handle-based interface with comparison counting, driving Dijkstra, Prim, heap sort and k-way merge benchmarks. |
 | 2026-12-10 | [Gröbner Bases and Buchberger's Algorithm with Elimination, Ideal Membership and Polynomial System Solving](groebner-bases-buchberger-ideal-solving/) | Exact-rational Buchberger algorithm with product/chain criteria, reduced bases, elimination, ideal membership, system solving and Gröbner-based graph 3-colouring. |
