@@ -9,6 +9,7 @@ A collection of from-scratch implementations of algorithms in optimisation, adve
 <!-- PROJECTS:START -->
 | Date | Project | Description |
 |------|---------|-------------|
+| 2026-12-14 | [Spatial Index Structures: k-d Tree, Ball Tree, R-tree and Quadtree for Nearest Neighbour and Range Queries](spatial-index-kdtree-balltree-rtree/) | Four from-scratch spatial indexes (k-d tree, ball tree, STR/dynamic R-tree, orthtree) with exact kNN, radius and window queries, validated against brute force and benchmarked up to 12 dimensions. |
 | 2026-12-13 | [Robust Regression: M-Estimators, RANSAC, Least Median of Squares and Theil-Sen with Breakdown Analysis](robust-regression-ransac-m-estimators/) | Huber/Tukey IRLS M-estimators, generic RANSAC, LMedS and Theil-Sen/repeated-median regression with empirical breakdown curves under vertical and leverage contamination. |
 | 2026-12-13 | [Ant Colony Optimisation: Ant System, MAX-MIN and Ant Colony System for TSP and Quadratic Assignment](ant-colony-tsp-qap-optimization/) | Ant System, MMAS and Ant Colony System for the TSP with 2-opt/Or-opt local search, plus a MAX-MIN ant solver for the quadratic assignment problem with O(n) swap deltas. |
 | 2026-12-12 | [Kernel Ridge Regression at Scale: Nyström Approximation, Random Fourier Features and Preconditioned Conjugate Gradient](kernel-ridge-nystrom-random-features/) | Exact, Nyström (uniform, leverage, D² landmarks) and random Fourier feature kernel ridge regression with a Nyström-preconditioned conjugate gradient solver and accuracy/time benchmarks. |
