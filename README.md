@@ -9,6 +9,7 @@ A collection of from-scratch implementations of algorithms in optimisation, adve
 <!-- PROJECTS:START -->
 | Date | Project | Description |
 |------|---------|-------------|
+| 2026-12-15 | [Derivative-Free Optimisation: Nelder-Mead, Powell, Pattern Search and Model-Based Trust Regions](derivative-free-nelder-mead-powell/) | Adaptive Nelder-Mead, Powell's conjugate directions with Brent line search, pattern search and a quadratic-model trust region compared on smooth, non-smooth and noisy test problems. |
 | 2026-12-14 | [Tensor Decompositions: CP-ALS, Tucker (HOSVD/HOOI), Tensor Power Method and Completion](tensor-decomposition-cp-tucker-hosvd/) | Tensor decomposition library with CP-ALS, HOSVD/ST-HOSVD/HOOI Tucker, a deflating tensor power method, EM tensor completion and CORCONDIA rank selection. |
 | 2026-12-14 | [Spatial Index Structures: k-d Tree, Ball Tree, R-tree and Quadtree for Nearest Neighbour and Range Queries](spatial-index-kdtree-balltree-rtree/) | Four from-scratch spatial indexes (k-d tree, ball tree, STR/dynamic R-tree, orthtree) with exact kNN, radius and window queries, validated against brute force and benchmarked up to 12 dimensions. |
 | 2026-12-13 | [Robust Regression: M-Estimators, RANSAC, Least Median of Squares and Theil-Sen with Breakdown Analysis](robust-regression-ransac-m-estimators/) | Huber/Tukey IRLS M-estimators, generic RANSAC, LMedS and Theil-Sen/repeated-median regression with empirical breakdown curves under vertical and leverage contamination. |
