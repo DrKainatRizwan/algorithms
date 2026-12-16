@@ -9,6 +9,7 @@ A collection of from-scratch implementations of algorithms in optimisation, adve
 <!-- PROJECTS:START -->
 | Date | Project | Description |
 |------|---------|-------------|
+| 2026-12-16 | [Regular-Expression Engines: Thompson NFA, Subset Construction, Hopcroft Minimisation and Brzozowski Derivatives](regex-nfa-dfa-derivatives-minimization/) | Thompson NFA, subset-construction DFA with Hopcroft minimisation and Brzozowski derivatives (with intersection and complement), plus equivalence checking, word counting and a backtracking baseline. |
 | 2026-12-16 | [Hash-Based Signatures: Lamport, Winternitz, Merkle (XMSS-style) and Hypertrees](hash-based-signatures-lamport-wots-xmss/) | Lamport, WOTS+-style Winternitz, stateful Merkle and hypertree signatures over SHA-256 with key-reuse and checksum forgery demonstrations. |
 | 2026-12-15 | [Successive Halving, Hyperband and ASHA: Multi-Fidelity Hyperparameter Search with Parallel Simulation](successive-halving-hyperband-asha/) | Successive Halving, Hyperband and a discrete-event ASHA simulator with resumable training, benchmarked against full-budget random search on synthetic curves and a logistic regression task. |
 | 2026-12-15 | [Derivative-Free Optimisation: Nelder-Mead, Powell, Pattern Search and Model-Based Trust Regions](derivative-free-nelder-mead-powell/) | Adaptive Nelder-Mead, Powell's conjugate directions with Brent line search, pattern search and a quadratic-model trust region compared on smooth, non-smooth and noisy test problems. |
