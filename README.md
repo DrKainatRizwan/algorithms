@@ -9,6 +9,7 @@ A collection of from-scratch implementations of algorithms in optimisation, adve
 <!-- PROJECTS:START -->
 | Date | Project | Description |
 |------|---------|-------------|
+| 2026-12-17 | [Conformal Prediction: Split, CQR, Jackknife+, CV+, Full Conformal and Adaptive Coverage](conformal-prediction-jackknife-coverage/) | Split, CQR, jackknife+, CV+, exact full conformal for ridge, LAC/APS/Mondrian classification sets and adaptive conformal inference, benchmarked for coverage, width and conditional coverage under shift. |
 | 2026-12-16 | [AES Block-Cipher Modes and Padding-Oracle Attacks: CBC Decryption and Forgery, ECB, CTR and CBC-MAC Weaknesses](aes-cbc-padding-oracle-attacks/) | From-scratch AES with CBC/CTR/GCM and practical attacks: padding oracle (including timing), ECB byte-at-a-time, bit flipping, CTR keystream reuse and CBC-MAC forgery. |
 | 2026-12-16 | [Regular-Expression Engines: Thompson NFA, Subset Construction, Hopcroft Minimisation and Brzozowski Derivatives](regex-nfa-dfa-derivatives-minimization/) | Thompson NFA, subset-construction DFA with Hopcroft minimisation and Brzozowski derivatives (with intersection and complement), plus equivalence checking, word counting and a backtracking baseline. |
 | 2026-12-16 | [Hash-Based Signatures: Lamport, Winternitz, Merkle (XMSS-style) and Hypertrees](hash-based-signatures-lamport-wots-xmss/) | Lamport, WOTS+-style Winternitz, stateful Merkle and hypertree signatures over SHA-256 with key-reuse and checksum forgery demonstrations. |
