@@ -9,6 +9,7 @@ A collection of from-scratch implementations of algorithms in optimisation, adve
 <!-- PROJECTS:START -->
 | Date | Project | Description |
 |------|---------|-------------|
+| 2026-12-21 | [Graph Isomorphism: Weisfeiler-Leman Refinement, VF2 Backtracking and Canonical Labelling](graph-isomorphism-weisfeiler-leman-vf2/) | Graph isomorphism via 1-WL/2-WL refinement, VF2 matching and individualisation-refinement canonical forms with automorphism counting, including WL-hard strongly regular pairs. |
 | 2026-12-18 | [ElGamal Re-encryption Mixnet with Verifiable Shuffles and Onion Routing](elgamal-reencryption-mixnet-onion-routing/) | Verifiable re-encryption mixnets with cut-and-choose shuffle proofs, threshold decryption, onion routing and timing-attack anonymity analysis. |
 | 2026-12-17 | [Conformal Prediction: Split, CQR, Jackknife+, CV+, Full Conformal and Adaptive Coverage](conformal-prediction-jackknife-coverage/) | Split, CQR, jackknife+, CV+, exact full conformal for ridge, LAC/APS/Mondrian classification sets and adaptive conformal inference, benchmarked for coverage, width and conditional coverage under shift. |
 | 2026-12-16 | [AES Block-Cipher Modes and Padding-Oracle Attacks: CBC Decryption and Forgery, ECB, CTR and CBC-MAC Weaknesses](aes-cbc-padding-oracle-attacks/) | From-scratch AES with CBC/CTR/GCM and practical attacks: padding oracle (including timing), ECB byte-at-a-time, bit flipping, CTR keystream reuse and CBC-MAC forgery. |
