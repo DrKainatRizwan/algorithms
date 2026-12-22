@@ -9,6 +9,7 @@ A collection of from-scratch implementations of algorithms in optimisation, adve
 <!-- PROJECTS:START -->
 | Date | Project | Description |
 |------|---------|-------------|
+| 2026-12-22 | [Submodular Optimisation: Greedy, Matroid, Non-Monotone and Streaming Algorithms](submodular-greedy-matroid-streaming/) | Lazy, stochastic, matroid and knapsack greedy, continuous greedy with pipage rounding, double greedy and Sieve-Streaming with data-dependent quality certificates. |
 | 2026-12-21 | [Surface-Code Decoding: Blossom Matching, Union-Find and Threshold Estimation](surface-code-matching-union-find/) | Rotated surface code with from-scratch blossom matching, Union-Find and exact maximum-likelihood decoders, plus Monte-Carlo threshold estimation under code-capacity and phenomenological noise. |
 | 2026-12-21 | [Graph Isomorphism: Weisfeiler-Leman Refinement, VF2 Backtracking and Canonical Labelling](graph-isomorphism-weisfeiler-leman-vf2/) | Graph isomorphism via 1-WL/2-WL refinement, VF2 matching and individualisation-refinement canonical forms with automorphism counting, including WL-hard strongly regular pairs. |
 | 2026-12-18 | [ElGamal Re-encryption Mixnet with Verifiable Shuffles and Onion Routing](elgamal-reencryption-mixnet-onion-routing/) | Verifiable re-encryption mixnets with cut-and-choose shuffle proofs, threshold decryption, onion routing and timing-attack anonymity analysis. |
