@@ -9,6 +9,7 @@ A collection of from-scratch implementations of algorithms in optimisation, adve
 <!-- PROJECTS:START -->
 | Date | Project | Description |
 |------|---------|-------------|
+| 2026-12-23 | [Oblivious RAM: Square-Root ORAM, Path ORAM and Access-Pattern Leakage Attacks](oblivious-ram-path-oram/) | From-scratch square-root and recursive Path ORAM with Merkle integrity and oblivious sorting, set against frequency and Markov attacks on leaky encrypted storage. |
 | 2026-12-22 | [Binary Decision Diagrams: Sifting, Zero-Suppressed Path Enumeration and Symbolic Model Checking](binary-decision-diagrams-symbolic-reachability/) | From-scratch ROBDD and ZDD engines with sifting reordering, Simpath path enumeration, symbolic reachability with counterexamples and exact network reliability. |
 | 2026-12-22 | [Submodular Optimisation: Greedy, Matroid, Non-Monotone and Streaming Algorithms](submodular-greedy-matroid-streaming/) | Lazy, stochastic, matroid and knapsack greedy, continuous greedy with pipage rounding, double greedy and Sieve-Streaming with data-dependent quality certificates. |
 | 2026-12-21 | [Surface-Code Decoding: Blossom Matching, Union-Find and Threshold Estimation](surface-code-matching-union-find/) | Rotated surface code with from-scratch blossom matching, Union-Find and exact maximum-likelihood decoders, plus Monte-Carlo threshold estimation under code-capacity and phenomenological noise. |
