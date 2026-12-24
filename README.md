@@ -9,6 +9,7 @@ A collection of from-scratch implementations of algorithms in optimisation, adve
 <!-- PROJECTS:START -->
 | Date | Project | Description |
 |------|---------|-------------|
+| 2026-12-24 | [Quantum Error Mitigation: Zero-Noise Extrapolation, Probabilistic Error Cancellation and Readout Correction](quantum-error-mitigation-zne-pec/) | Zero-noise extrapolation, probabilistic error cancellation, readout unfolding, Clifford data regression and virtual distillation on an exact noisy-circuit simulator. |
 | 2026-12-24 | [Neural Network Verification: CROWN, Alpha/Beta-CROWN and Branch-and-Bound for ReLU Networks](neural-verification-crown-branch-bound/) | IBP, CROWN, alpha/beta-CROWN and LP relaxation bounds with complete branch-and-bound verification of ReLU networks and interval-bound certified training. |
 | 2026-12-23 | [Succinct Interactive Proofs: Sum-Check, GKR and FRI Polynomial Commitments](sumcheck-gkr-fri-proofs/) | From-scratch sum-check, GKR with a linear-time prover and FRI polynomial commitments, with matrix-product, triangle and #SAT proofs and empirical soundness tests. |
 | 2026-12-23 | [Oblivious RAM: Square-Root ORAM, Path ORAM and Access-Pattern Leakage Attacks](oblivious-ram-path-oram/) | From-scratch square-root and recursive Path ORAM with Merkle integrity and oblivious sorting, set against frequency and Markov attacks on leaky encrypted storage. |
