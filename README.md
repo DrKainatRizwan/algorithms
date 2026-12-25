@@ -9,6 +9,7 @@ A collection of from-scratch implementations of algorithms in optimisation, adve
 <!-- PROJECTS:START -->
 | Date | Project | Description |
 |------|---------|-------------|
+| 2026-12-25 | [Decomposition Methods for Large-Scale Optimisation: Column Generation, Branch-and-Price, Benders and Lagrangian Relaxation](column-generation-benders-lagrangian/) | From-scratch column generation, Ryan-Foster branch-and-price, Benders decomposition with Pareto-optimal cuts, and Lagrangian and Dantzig-Wolfe bounds on a custom simplex solver. |
 | 2026-12-25 | [POMDP Planning: Exact Alpha-Vector Value Iteration, Point-Based Solvers and Monte-Carlo Online Search](pomdp-alpha-vectors-point-based/) | From-scratch incremental pruning, PBVI, Perseus, HSVI and POMCP solvers for partially observable decision problems, with certified value bounds. |
 | 2026-12-24 | [Quantum Error Mitigation: Zero-Noise Extrapolation, Probabilistic Error Cancellation and Readout Correction](quantum-error-mitigation-zne-pec/) | Zero-noise extrapolation, probabilistic error cancellation, readout unfolding, Clifford data regression and virtual distillation on an exact noisy-circuit simulator. |
 | 2026-12-24 | [Neural Network Verification: CROWN, Alpha/Beta-CROWN and Branch-and-Bound for ReLU Networks](neural-verification-crown-branch-bound/) | IBP, CROWN, alpha/beta-CROWN and LP relaxation bounds with complete branch-and-bound verification of ReLU networks and interval-bound certified training. |
