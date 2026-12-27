@@ -9,6 +9,7 @@ A collection of from-scratch implementations of algorithms in optimisation, adve
 <!-- PROJECTS:START -->
 | Date | Project | Description |
 |------|---------|-------------|
+| 2026-12-27 | [Offline Reinforcement Learning: Pessimistic Planning, Safe Policy Improvement and Off-Policy Evaluation](offline-rl-pessimism-policy-evaluation/) | VI-LCB, SPIBB, BCQ and CQL planners with importance-sampling, doubly robust and marginalised off-policy estimators and high-confidence bounds on finite MDPs. |
 | 2026-12-27 | [Machine Unlearning: Exact, Certified and Audited Data Removal with SISA, Newton Updates and Influence Functions](machine-unlearning-certified-removal/) | Certified Newton removal, SISA sharded retraining, ridge downdates and influence functions, audited with a likelihood-ratio membership-inference attack. |
 | 2026-12-26 | [Leveled Homomorphic Encryption: BFV and CKKS with Relinearisation, Slot Rotations and Noise Budgets](leveled-homomorphic-bfv-ckks/) | From-scratch BFV and CKKS on an RNS/NTT ring with relinearisation, slot rotations, encrypted linear algebra and the CKKS shared-decryption key-recovery attack. |
 | 2026-12-26 | [Black-Box Adversarial Attacks: Query-Efficient Score-Based, Decision-Based and Transfer Methods with Stateful Defences](black-box-adversarial-query-attacks/) | NES, SimBA, Square, Boundary, HopSkipJump and substitute-transfer attacks against a query-counting oracle, with random-noise and stateful-detection defences. |
