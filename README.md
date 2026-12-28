@@ -9,6 +9,7 @@ A collection of from-scratch implementations of algorithms in optimisation, adve
 <!-- PROJECTS:START -->
 | Date | Project | Description |
 |------|---------|-------------|
+| 2026-12-28 | [Inverse Reinforcement Learning: Maximum Entropy, Apprenticeship, Bayesian and Preference-Based Reward Recovery](inverse-reinforcement-learning-reward-recovery/) | Maximum causal entropy, projection and MWAL apprenticeship, Bayesian and preference-based reward learning on tabular MDPs, with transfer and EPIC-distance evaluation. |
 | 2026-12-28 | [Approximate Membership Filters: Cuckoo, Quotient and Xor Filters versus Bloom](approximate-membership-cuckoo-quotient-xor/) | From-scratch Bloom, cuckoo, quotient and xor filters with deletion, merging and hypergraph peeling, compared on space, speed and measured false-positive rate. |
 | 2026-12-27 | [Offline Reinforcement Learning: Pessimistic Planning, Safe Policy Improvement and Off-Policy Evaluation](offline-rl-pessimism-policy-evaluation/) | VI-LCB, SPIBB, BCQ and CQL planners with importance-sampling, doubly robust and marginalised off-policy estimators and high-confidence bounds on finite MDPs. |
 | 2026-12-27 | [Machine Unlearning: Exact, Certified and Audited Data Removal with SISA, Newton Updates and Influence Functions](machine-unlearning-certified-removal/) | Certified Newton removal, SISA sharded retraining, ridge downdates and influence functions, audited with a likelihood-ratio membership-inference attack. |
