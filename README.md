@@ -9,6 +9,7 @@ A collection of from-scratch implementations of algorithms in optimisation, adve
 <!-- PROJECTS:START -->
 | Date | Project | Description |
 |------|---------|-------------|
+| 2026-12-29 | [Quantum State and Process Tomography: Maximum Likelihood, Compressed Sensing and Classical Shadows](quantum-tomography-classical-shadows/) | State and process tomography by inversion, maximum likelihood and compressed sensing, plus classical shadows with locally biased and derandomised measurement design. |
 | 2026-12-29 | [Semidefinite Programming: Interior-Point Solver with Goemans-Williamson Max-Cut, Lovász Theta and Sum-of-Squares Optimisation](semidefinite-programming-maxcut-theta-sos/) | A from-scratch primal-dual SDP solver applied to Max-Cut rounding and cutting planes, the Lovász theta number and sum-of-squares polynomial optimisation. |
 | 2026-12-28 | [Inverse Reinforcement Learning: Maximum Entropy, Apprenticeship, Bayesian and Preference-Based Reward Recovery](inverse-reinforcement-learning-reward-recovery/) | Maximum causal entropy, projection and MWAL apprenticeship, Bayesian and preference-based reward learning on tabular MDPs, with transfer and EPIC-distance evaluation. |
 | 2026-12-28 | [Approximate Membership Filters: Cuckoo, Quotient and Xor Filters versus Bloom](approximate-membership-cuckoo-quotient-xor/) | From-scratch Bloom, cuckoo, quotient and xor filters with deletion, merging and hypergraph peeling, compared on space, speed and measured false-positive rate. |
