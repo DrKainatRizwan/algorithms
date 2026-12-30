@@ -9,6 +9,7 @@ A collection of from-scratch implementations of algorithms in optimisation, adve
 <!-- PROJECTS:START -->
 | Date | Project | Description |
 |------|---------|-------------|
+| 2026-12-30 | [Quantum Walks: Coined, Continuous-Time and Szegedy Walks for Spatial Search and Hitting Times](quantum-walks-spatial-search-szegedy/) | From-scratch coined, continuous-time and Szegedy quantum walks for spatial search, with Lanczos propagation, hitting-time speedups and decoherence studies. |
 | 2026-12-29 | [Quantum State and Process Tomography: Maximum Likelihood, Compressed Sensing and Classical Shadows](quantum-tomography-classical-shadows/) | State and process tomography by inversion, maximum likelihood and compressed sensing, plus classical shadows with locally biased and derandomised measurement design. |
 | 2026-12-29 | [Semidefinite Programming: Interior-Point Solver with Goemans-Williamson Max-Cut, Lovász Theta and Sum-of-Squares Optimisation](semidefinite-programming-maxcut-theta-sos/) | A from-scratch primal-dual SDP solver applied to Max-Cut rounding and cutting planes, the Lovász theta number and sum-of-squares polynomial optimisation. |
 | 2026-12-28 | [Inverse Reinforcement Learning: Maximum Entropy, Apprenticeship, Bayesian and Preference-Based Reward Recovery](inverse-reinforcement-learning-reward-recovery/) | Maximum causal entropy, projection and MWAL apprenticeship, Bayesian and preference-based reward learning on tabular MDPs, with transfer and EPIC-distance evaluation. |
