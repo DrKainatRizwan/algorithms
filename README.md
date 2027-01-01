@@ -9,6 +9,7 @@ A collection of from-scratch implementations of algorithms in optimisation, adve
 <!-- PROJECTS:START -->
 | Date | Project | Description |
 |------|---------|-------------|
+| 2027-01-01 | [Code-Based Post-Quantum Cryptography: Goppa McEliece, Niederreiter and Information-Set Decoding Attacks](code-based-mceliece-goppa-decoding/) | Binary Goppa codes with Patterson decoding, McEliece and Niederreiter encryption with a KEM, Prange, Lee-Brickell and Stern decoding, and attacks on the textbook scheme. |
 | 2026-12-31 | [Model Extraction Attacks and Defences: Equation Solving, Exact ReLU Recovery, Tree Path Finding and Surrogate Stealing](model-extraction-attacks-defences/) | Black-box model stealing from scratch, recovering linear models, ReLU networks and decision trees, with surrogate training, output perturbation and query-stream detection. |
 | 2026-12-31 | [Parameterised Algorithms: Kernelisation, Colour Coding, Iterative Compression and Treewidth Dynamic Programming](fixed-parameter-treewidth-colour-coding/) | Fixed-parameter algorithms from scratch: vertex cover kernels, colour coding for k-paths, iterative compression and dynamic programming over tree decompositions. |
 | 2026-12-30 | [Threshold and Multi-Party Schnorr Signatures: FROST, ROAST, MuSig2 and Concurrent-Session Attacks](threshold-schnorr-frost-musig2/) | From-scratch FROST, ROAST and MuSig2 signing over secp256k1 with distributed key generation, plus rogue-key, nonce-reuse and ROS forgery attacks. |
