@@ -9,6 +9,7 @@ A collection of from-scratch implementations of algorithms in optimisation, adve
 <!-- PROJECTS:START -->
 | Date | Project | Description |
 |------|---------|-------------|
+| 2027-01-01 | [Constrained Reinforcement Learning: Occupancy-Measure Linear Programming, Primal-Dual Policy Optimisation and Safe Exploration](constrained-mdp-safe-rl/) | Exact LP solution of constrained MDPs with shadow prices, primal-dual, PID Lagrangian and CRPO policy optimisation, and optimistic versus pessimistic learning under unknown dynamics. |
 | 2027-01-01 | [Code-Based Post-Quantum Cryptography: Goppa McEliece, Niederreiter and Information-Set Decoding Attacks](code-based-mceliece-goppa-decoding/) | Binary Goppa codes with Patterson decoding, McEliece and Niederreiter encryption with a KEM, Prange, Lee-Brickell and Stern decoding, and attacks on the textbook scheme. |
 | 2026-12-31 | [Model Extraction Attacks and Defences: Equation Solving, Exact ReLU Recovery, Tree Path Finding and Surrogate Stealing](model-extraction-attacks-defences/) | Black-box model stealing from scratch, recovering linear models, ReLU networks and decision trees, with surrogate training, output perturbation and query-stream detection. |
 | 2026-12-31 | [Parameterised Algorithms: Kernelisation, Colour Coding, Iterative Compression and Treewidth Dynamic Programming](fixed-parameter-treewidth-colour-coding/) | Fixed-parameter algorithms from scratch: vertex cover kernels, colour coding for k-paths, iterative compression and dynamic programming over tree decompositions. |
