@@ -9,6 +9,7 @@ A collection of from-scratch implementations of algorithms in optimisation, adve
 <!-- PROJECTS:START -->
 | Date | Project | Description |
 |------|---------|-------------|
+| 2027-01-02 | [Verifiable Delay Functions: Time-Lock Puzzles, Wesolowski and Pietrzak Proofs over RSA and Class Groups](verifiable-delay-functions-class-groups/) | Repeated-squaring delay functions over RSA and class groups with Wesolowski and Pietrzak proofs, time-lock puzzles, randomness beacons and soundness attacks. |
 | 2027-01-02 | [Online Algorithms and Competitive Analysis: Ski Rental, Paging, k-Server, Secretary and Matching with Learning-Augmented Predictions](online-algorithms-competitive-predictions/) | Classical and prediction-augmented online algorithms for ski rental, caching, k-server, optimal stopping and matching, measured against exact offline optima. |
 | 2027-01-01 | [Constrained Reinforcement Learning: Occupancy-Measure Linear Programming, Primal-Dual Policy Optimisation and Safe Exploration](constrained-mdp-safe-rl/) | Exact LP solution of constrained MDPs with shadow prices, primal-dual, PID Lagrangian and CRPO policy optimisation, and optimistic versus pessimistic learning under unknown dynamics. |
 | 2027-01-01 | [Code-Based Post-Quantum Cryptography: Goppa McEliece, Niederreiter and Information-Set Decoding Attacks](code-based-mceliece-goppa-decoding/) | Binary Goppa codes with Patterson decoding, McEliece and Niederreiter encryption with a KEM, Prange, Lee-Brickell and Stern decoding, and attacks on the textbook scheme. |
